@@ -18,5 +18,4 @@ Workflow looks like this:
  - Test by moving a copy of orchid_swagger.yaml in the dist directory and running http-server in the dist directory.
 
 ## Branding
- - Replace "@IPC_BRAND_APP_NAME@" 🡺 "My Cool VMS" in `dist/index.html`.
  - Add the `dist/favicon.png` asset.
