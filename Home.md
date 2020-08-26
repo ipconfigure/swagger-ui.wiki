@@ -1,4 +1,5 @@
 ## Getting Started
+See orchid wiki for full explanation on how to build the full dep file: [https://github.com/ipconfigure/orchid/wiki/Updating-Swagger](https://github.com/ipconfigure/orchid/wiki/Updating-Swagger)
 
 This project requires Node 6.  Check this with `node -v`.  Our other products with Node 4. We use nvm to manage both node versions in parallel.
 
